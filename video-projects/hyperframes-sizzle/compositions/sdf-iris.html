@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8" />
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <style>
@@ -17,7 +18,8 @@
         overflow: hidden;
       }
     </style>
-  </head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
   <body>
     <div
       id="root"
@@ -75,7 +77,7 @@
           top: 60px;
           bottom: 60px;
           width: 1px;
-          background: #ffc300;
+          background: #6c67bd;
           opacity: 0.15;
         }
         .bp-number {
@@ -87,7 +89,7 @@
           position: absolute;
           top: 40px;
           left: 60px;
-          color: #ffc300;
+          color: #6c67bd;
         }
 
         /* Right panel typography */
@@ -96,7 +98,7 @@
           font-size: 38px;
           letter-spacing: 0.08em;
           margin-bottom: 20px;
-          color: #ffc300;
+          color: #6c67bd;
         }
         .bp-plabel {
           font-family: "Space Mono", monospace;
@@ -105,7 +107,7 @@
           letter-spacing: 0.3em;
           text-transform: uppercase;
           margin-bottom: 10px;
-          color: #ffc300;
+          color: #6c67bd;
           opacity: 0.5;
         }
         .bp-prompt {
@@ -115,7 +117,7 @@
           padding: 16px 20px;
           border-radius: 6px;
           margin-bottom: 20px;
-          color: #ffc300;
+          color: #6c67bd;
           background: rgba(255, 195, 0, 0.06);
           border: 1px solid rgba(255, 195, 0, 0.12);
         }
@@ -145,7 +147,35 @@
           letter-spacing: 0.06em;
           opacity: 0.12;
         }
-      </style>
+      
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 
       <div class="bp-grid"></div>
       <div class="bp-divider"></div>
@@ -153,9 +183,9 @@
 
       <!-- GL demo scenes (captured as textures, then hidden) -->
       <div id="s1" class="scene" style="background: #003049">
-        <div class="scene-label" style="color: #ffc300">SCENE A</div>
+        <div class="scene-label" style="color: #6c67bd">SCENE A</div>
       </div>
-      <div id="s2" class="scene" style="background: #ffc300; opacity: 0">
+      <div id="s2" class="scene" style="background: #6c67bd; opacity: 0">
         <div class="scene-label" style="color: #003049">SCENE B</div>
       </div>
 
