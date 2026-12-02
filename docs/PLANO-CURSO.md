@@ -301,7 +301,7 @@ A lêÂ³gica êÂ© clara: **primeiro o aluno aprende a pensar visualmente 
 **Conceitos-chave:**
 - Estrutura têÂ­pica de SaaS promo: hook ê¢â â problema ê¢â â soluêÂ§êÂ£o (produto em aêÂ§êÂ£o) ê¢â â prova social ê¢â â CTA
 - Uso de blocos do registry: quando um bloco pronto êÂ© melhor que reinventar
-- Shader transitions: `glitch`, `whip-pan`, `cARCKHêtic-zoom`, `light-leak`, `sdf-iris`
+- Shader transitions: `glitch`, `whip-pan`, `cARCKHÉtic-zoom`, `light-leak`, `sdf-iris`
 - Kinetic typography: chrome gradient + halo glow + motion blur
 - Outro breathing: hold de 4ê¢â¬â6s com o logo + URL
 
