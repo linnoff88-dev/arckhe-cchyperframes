@@ -69,7 +69,7 @@ Think about what the transition _communicates_, not just what it looks like.
 
 ## Implementation
 
-Read [transitions/catalog.md](transitions/catalog.md) for GSAP code and hard rules for every transition type.
+Read [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/) for GSAP code and hard rules for every transition type.
 
 | Category    | CSS                                                            | Shader (WebGL)                                                            |
 | ----------- | -------------------------------------------------------------- | ------------------------------------------------------------------------- |
