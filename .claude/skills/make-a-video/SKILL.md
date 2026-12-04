@@ -34,7 +34,7 @@ Ask one question at a time via `AskUserQuestion`, multiple-choice where possible
 2. Who's the audience? (open-ended)
 3. Target duration? (10â€“20s short Â· 20â€“45s promo Â· 45â€“90s explainer Â· 1.5â€“3 min lesson Â· custom)
 4. Aspect ratio? (16:9 1920ê—1080 Â· 9:16 1080ê—1920 Â· 1:1 1080ê—1080)
-5. Frame rate? (30 default Â· 60 for crisp UI Â· 24 cARCKHÉtic)
+5. Frame rate? (30 default Â· 60 for crisp UI Â· 24 cinematic)
 6. Platform / delivery constraints? (file size Â· deadline Â· where it'll play)
 
 **Gate:** all six captured. If the answer is 9:16 + face-cam, plan to hand off to `/short-form-video` at Gate 5.

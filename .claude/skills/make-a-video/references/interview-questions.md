@@ -45,7 +45,7 @@ Probe: industry Â· expertise level Â· platform they'll watch on Â· what sh
 **Q5. Frame rate?**
 - 30 fps (default, good for everything)
 - 60 fps (crisp UI, product demos, game footage)
-- 24 fps (cARCKHÉtic)
+- 24 fps (cinematic)
 
 **Q6. Platform / delivery constraints?**
 - Where will it play? (site hero Â· TikTok Â· LinkedIn Â· YouTube Â· internal deck Â· other)

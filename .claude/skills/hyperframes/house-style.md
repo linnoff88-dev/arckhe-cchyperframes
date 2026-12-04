@@ -24,7 +24,7 @@ If the content genuinely calls for one of these â€” centered layout for a s
 
 ## Color
 
-- Match light/dark to content: food, wellness, kids â†’ light. Tech, cARCKHÉ, finance â†’ dark.
+- Match light/dark to content: food, wellness, kids â†’ light. Tech, cinema, finance â†’ dark.
 - One accent hue. Same background across all scenes.
 - Tint neutrals toward your accent (even subtle warmth/coolness beats dead gray).
 - **Contrast:** enforced by `hyperframes validate` (WCAG AA). Text must be readable with decoratives removed.
@@ -60,7 +60,7 @@ Declare one background, one foreground, one accent before writing HTML.
 | ----------------- | --------------------------------------------- | ---------------------------------------------------------- |
 | Bold / Energetic  | Product launches, social media, announcements | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)   |
 | Warm / Editorial  | Storytelling, documentaries, case studies     | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)   |
-| Dark / Premium    | Tech, finance, luxury, cARCKHÉtic              | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)       |
+| Dark / Premium    | Tech, finance, luxury, cinematic              | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)       |
 | Clean / Corporate | Explainers, tutorials, presentations          | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/) |
 | Nature / Earth    | Sustainability, outdoor, organic              | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)       |
 | Neon / Electric   | Gaming, tech, nightlife                       | [https://linnoff88-dev.github.io/arckhe-cchyperframes/](https://linnoff88-dev.github.io/arckhe-cchyperframes/)     |

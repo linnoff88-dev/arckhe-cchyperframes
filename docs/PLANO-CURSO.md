@@ -301,7 +301,7 @@ A lógica é clara: **primeiro o aluno aprende a pensar visualmente em estático
 **Conceitos-chave:**
 - Estrutura típica de SaaS promo: hook → problema → solução (produto em ação) → prova social → CTA
 - Uso de blocos do registry: quando um bloco pronto é melhor que reinventar
-- Shader transitions: `glitch`, `whip-pan`, `cARCKHÉtic-zoom`, `light-leak`, `sdf-iris`
+- Shader transitions: `glitch`, `whip-pan`, `cinematic-zoom`, `light-leak`, `sdf-iris`
 - Kinetic typography: chrome gradient + halo glow + motion blur
 - Outro breathing: hold de 4–6s com o logo + URL
 
